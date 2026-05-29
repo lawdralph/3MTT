@@ -53,10 +53,11 @@ a:hover{
     padding:  10px;
     border-radius: 16px;
     font-size: 14px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
 }
 h1{
     font-size: 60px;
-    font-family: geist;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
 
 }
 .big-text{
@@ -115,8 +116,8 @@ button:hover{
     width: 100%;
 }
 
-h2,h3,h4{
-    font-size: 40px;
+h2,h3{
+    font-size: 32px;
     font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
 }
 h5{
@@ -136,10 +137,6 @@ hr{
     background-color: rgb(66, 255, 88);
     margin-top: 50px;
 }
-.main-sect{
-    /* margin: 100px 100px 0 100px; */
-}
-
 .cards-sect{
     display: flex;
     flex-wrap: wrap;
@@ -223,12 +220,13 @@ li::marker {
     border: solid 2px rgb(20, 220, 53);
 }
 .pricing-cards:hover{
-    background-color: #8effc3;
+    background-color: #dbffec;
     border-radius: 0 14px;
     border: solid 4px rgb(20, 220, 53);
 }
 h4{
-    font-size: 24px;
+    font-size: 20px;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
 }
 .price-list{
     margin: 20px -30px;
@@ -243,7 +241,7 @@ h4{
 }
 
 h3{
-    font-size: 42px;
+    font-size: 36px;
     color:white;
 }
 .foot-sect{
@@ -264,6 +262,15 @@ h3{
     color:white;
 }
 
+p{
+    font-size: 14px;
+}
+
+
+/* 
+Tablet
+view 
+Area*/
 @media (max-width:1024px) {
 body{
     padding:0  50px;
@@ -272,32 +279,76 @@ body{
     margin: 0 -50px;
     padding: 10px 10px;
 }
-.assets{
+.hero{
     flex-direction: column;
+}
+.header-image{
+    margin: 20px 0;
+}
+.portfolio-image{
+    margin: 20px 0;
+}
+.assets{
+    flex-direction: column-reverse;
     margin: 0 -50px;
-    padding:50px;   
+    padding: 50px;   
  }
+ .assets-image{
+    width: 100%;
+}
+h1{
+    font-size: 42px;
+}
+h2,h3,h4{
+    font-size: 20px;
+}
+.pricing-div{
+    flex-direction: column;
+}
+.portfolio{
+    flex-direction: column;
+
+}
 .foot-sect{
     margin: 0 -50px;
     padding: 50px;
 }
 }
-@media (max-width:720px) {
+
+
+
+
+
+/* 
+Mobile
+View 
+Area */
+@media (max-width:550px) {
 body{
     padding:0  20px;
-    }
-.hero{
-    flex-direction: column;
-    }
-.assets{
-    flex-direction: column;
-    margin: 0;
-    padding: 0;   
- }
- .foot-sect{
-    margin: 0;
-    padding: 0;
-    display: flex;
-    background-color: #000c32;
 }
+.nav{
+    margin: 20 -0px;
+    padding: 10px 10px;
+}
+h1{
+    font-size: 34px;
+}
+h2,h3,h4{
+    font-size: 18px;
+}
+.small-cards{
+    flex-direction: column;
+}
+.cards-sect{
+    flex-direction: column;
+    padding: 20px;
+}
+.foot-sect{
+    flex-direction: column;
+}
+p,li{
+    font-size: 14px;
+}
+
 }
