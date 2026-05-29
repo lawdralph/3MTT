@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Playbook</title>
+    <style>
+       .play{
+        width: 500px;
+        height: 500px;
+        border-radius: 50%;
+        animation: slideIn 4s ease-in 2s 6 forwards;
+       }
+       @keyframes slideIn {
+            0%{
+                background-color: green;
+                transform: translateX(755px);
+            }
+          
+            50%{
+                background-color: blue;
+                 transform: translateY(755px);
+            }
+           
+            100%{
+                background-color: goldenrod;
+                transform: translateZ(755px);
+            }
+
+       }
+   
+    </style>
+</head>
+<body>
+  <div class="play">
+    
+  </div>
+<script>
+    function greet(name, timeOfDay){
+        console.log(`hey, ${name}! Good ${timeOfDay}.`);
+    }
+greet('John', 'morning');
+
+    area = (length, breadth) => {
+        return length * breadth;
+    }
+console.log(area(5, 10));
+
+evenOrOdd = (number) => {
+    if(number %2 ===0){
+        console.log(`${number} is an even number.`);
+    } else {
+        console.log(`${number} is an odd number.`);
+    }
+}
+evenOrOdd(5);
+evenOrOdd(6);
+
+</script>
+
+
+
+</body>
+</html>

@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tasbeeh Counter</title>
+    <style>
+        body{
+            background-color: rgb(96, 199, 255);
+            margin-top: 150px;
+            
+        }
+        #container{
+            width: 60%;
+            margin: 0 auto;
+            border-radius: 15px;
+            padding: 70px;
+            background-color: rgb(5, 1, 28);
+
+        }
+        div{
+            margin-bottom: 35px;
+        }
+        #top{
+            text-align: right;
+            
+        }
+        .top{
+            height: 70px;
+            width: 70px;
+            font-size: 14px;
+            border-radius: 50%;
+            background-color: rgb(86, 196, 255);
+            
+        }
+        #main{
+            text-align: center;
+        }
+        .main{
+            height: 350px;
+            width: 350px;
+            border-radius: 50%;
+            background-color: rgb(86, 196, 255);
+            font-size: 70px;
+            font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+        }
+        #foot{
+            text-align: center;
+        }
+        p{
+            font-size: 35px;
+            font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+            color: azure;
+        }
+    </style>
+  
+</head>
+<body>
+    <section id="container">
+        <div id="top">
+            <!-- control buttons -->
+             <button id="res" class="top">Reset</button>
+             <button id="sub" class="top">Substract</button>
+             <button id="lim" class="top">Set Limit</button>
+        </div>
+        <div id="main">
+            <!--Main body-->
+            <button class="main">0</button>
+        </div>
+         <div id="foot">
+            <!--footer section-->
+            <p id="dlim"> Limit: none </p>
+        </div>
+    </section>
+      <script>
+
+        let count = 0;
+        let limit = Infinity;       
+
+         //count limit button
+        const limtext = document.querySelector('#dlim');
+        const limbutton = document.querySelector('#lim');
+        limbutton.addEventListener('click', () => {
+        const input = prompt("Set counter Limit"); 
+        if (input !== null) {
+             const num = parseInt(input);
+             if (!isNaN(num) && num > 0) {
+                limit = num;
+             }
+        limtext.textContent = "Limit is: " + limit;
+        }
+        
+        });
+
+         //increment button
+        const button = document.querySelector('.main');
+        button.addEventListener('click', () => {
+          if (count < limit) {
+            count++; 
+            button.textContent = count;  
+            } else{
+                alert('Limit Reached')
+            }
+        });
+        //subtract button
+        const subbutton = document.querySelector('#sub');
+        subbutton.addEventListener('click', () => {
+        count -= 1;
+        button.textContent = count;
+        });
+        
+        //reset button
+        const resbutton = document.querySelector('#res');
+        resbutton.addEventListener('click', () => {
+        count = 0;
+        limit = Infinity
+        button.textContent = count;
+        limtext.textContent = "Limit is: " + limit;
+        });
+    </script>
+</body>
+</html>

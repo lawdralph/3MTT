@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Form and Table</title>
+    <style>
+        body{
+
+            background-color: rgb(246, 251, 255); 
+        }
+        p{
+            text-align: center;
+        }
+        span{
+            color: #d00808;
+            font-size: 16px;
+        }
+        #form{
+            margin-bottom: 80px;
+        }
+        form{
+        
+            background-color: white;
+            margin: 20px auto;
+            max-width: 700px;
+            border: 1px solid; 
+            border-color: rgb(201, 201, 201); 
+            border-radius: 8px;
+            box-shadow: 0 0 10px rgba(0,0,0, 0.1);
+        }
+        form, label, tr{
+            font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+            font-size: 20px;
+
+            
+        }
+        input, textarea, select{
+            padding: 14px;
+            margin: 10px 0;
+            width: 96%;
+            border-radius: 4px;
+        }
+        form, select{
+            padding: 12px;
+            width: 100%;
+        }
+        button{
+
+            color: #fff;
+            padding: 8px;
+            border-radius: 4px;
+            width: 40%;
+            font-size: 20px;
+        }
+        .reset{
+            background: #820707;
+        }
+        .submit{
+            background: #030361;
+        }
+        table{
+            padding: 15px;
+            margin: 20px auto;
+            max-width: 80%;
+            border: 1px solid;  
+            border-radius: 8px;
+            border-color: rgb(201, 201, 201);
+            box-shadow: 0 0 10px rgba(0,0,0, 0.1);
+            background-color: #fff;
+        }
+        p,caption{
+            padding: 20px;
+            font-size: 32px;
+            font-family: 'Courier New', Courier, monospace;
+            font-weight: bold; 
+        }
+        td{
+            padding: 15px;
+        }
+    </style>
+</head>
+<body>
+    <div id="form">
+         <p>Registration Form</p>
+    <form action="post">
+       
+        <label for="firstname">First Name<span>*</span ></label>
+        <input class="text-area" type="text" name="firstname" id="firstname" placeholder="Enter your first name..." required>
+        <label for="lastname">Last Name<span>*</span></label>
+        <input class="text-area" type="text" name="lastname" id="lastname" placeholder="Enter your last name..." required><br>
+          <label for="email">Email<span>*</span> </label>
+        <input class="text-area" type="email" name="email" id="email" placeholder="Enter your email address..." required>
+          <label for="phone">Phone Number<span>*</span></label>
+        <input class="text-area" type="phone" name="phone" id="phone" placeholder="Enter your phone number..." required> <br>
+          <label for="age">Age<span>*</span> <br></label>
+        <input type="age" name="age" id="age" placeholder="Enter your age..." required><br>
+
+        <label for="">Gender<span>*</span><br></label>
+         <label for="male">Male: </label>
+        <input type="radio" name="gender" id="male" value="male" required>
+        <label for="female">Femle: </label>
+        <input type="radio" name="gender" id="female" value="female" required>
+        
+        <select name="course" id="course">
+            <option value="">Select Course</option>
+            <option value="software">Software Development</option>
+            <option value="security">Cyber Security</option>
+            <option value="design">UI/UX Design</option>
+            <option value="data">Data Analysis</option>
+        </select>
+<br>
+         <label for="date">Enrollment Date: <br></label>
+        <input type="date" name="date" id="date" required><br>
+        <button type="reset" class="reset">Reset</button>
+         <button type="submit" class="submit">Submit</button>
+    </form>
+    </div>
+    <hr>
+    <div id="table">
+             
+         <table>
+            <caption>Registered Students</caption>
+            <tr>
+                <th>First Name</th>
+                <th>Last Name</th>
+                <th>Email Address</th>
+                <th>Phone Number</th>
+                <th>Age</th>
+                <th>Gender</th>
+                <th>Course of Study</th>
+                <th>Enrollment Date</th>
+            </tr>
+            <tr>
+                <td>Enoch</td>
+                <td>Badejo</td>
+                <td>Enochbade@gmail.com</td>
+                <td>08023435642</td>
+                <td>Male</td>
+                <td>21</td>
+                <td>Cyber Security</td>
+                <td>January 2023</td>
+            </tr>
+            <tr>
+                <td>Chidinma</td>
+                <td>Rosiji</td>
+                <td>chirosijii@gmail.com</td>
+                <td>07023435642</td>
+                <td>Female</td>
+                <td>25</td>
+                <td>Data Analysis</td>
+                <td>March 2023</td>
+            </tr>
+            <tr>
+                <td>Sanni</td>
+                <td>Sheu</td>
+                <td>sheusanni01@gmail.com</td>
+                <td>08123435642</td>
+                <td>Male</td>
+                <td>24</td>
+                <td>UI/UX Design</td>
+                <td>April 2023</td>
+            </tr>
+            <tr>
+                <td>Ayodeji</td>
+                <td>Sofiat</td>
+                <td>Asofiy@gmail.com</td>
+                <td>09123435642</td>
+                <td>female</td>
+                <td>19</td>
+                <td>Software Development</td>
+                <td>June 2023</td>
+            </tr>
+            <tr>
+                <td>Gabriel</td>
+                <td>Oluwapamilerin</td>
+                <td>pamileeringab@gmail.com</td>
+                <td>08123435642</td>
+                <td>female</td>
+                <td>26</td>
+                <td>UI/UX design</td>
+                <td>April 2023</td>
+            </tr>
+            <tr>
+                <td>Enoch</td>
+                <td>Badejo</td>
+                <td>Enochbade@gmail.com</td>
+                <td>08023435642</td>
+                <td>Male</td>
+                <td>21</td>
+                <td>Cyber Security</td>
+                <td>January 2023</td>
+            </tr>
+            <tr>
+                <td>Chidinma</td>
+                <td>Rosiji</td>
+                <td>chirosijii@gmail.com</td>
+                <td>07023435642</td>
+                <td>Female</td>
+                <td>25</td>
+                <td>Data Analysis</td>
+                <td>March 2023</td>
+            </tr>
+            <tr>
+                <td>Sanni</td>
+                <td>Sheu</td>
+                <td>sheusanni01@gmail.com</td>
+                <td>08123435642</td>
+                <td>Male</td>
+                <td>24</td>
+                <td>UI/UX Design</td>
+                <td>April 2023</td>
+            </tr>
+            <tr>
+                <td>Ayodeji</td>
+                <td>Sofiat</td>
+                <td>Asofiy@gmail.com</td>
+                <td>09123435642</td>
+                <td>female</td>
+                <td>19</td>
+                <td>Software Development</td>
+                <td>June 2023</td>
+            </tr>
+            <tr>
+                <td>Gabriel</td>
+                <td>Oluwapamilerin</td>
+                <td>pamileeringab@gmail.com</td>
+                <td>08123435642</td>
+                <td>female</td>
+                <td>26</td>
+                <td>UI/UX design</td>
+                <td>April 2023</td>
+            </tr>
+         </table>
+    </div>
+</body>
+</html>
